@@ -13,7 +13,7 @@ from rubik.player import Player
 from rubik.solver import SolveError, find_solution
 from rubik.validation import validate
 
-DB_PATH = Path(__file__).resolve().parents[2] / "data" / "rubik_simple.db"
+DB_PATH = Path(__file__).resolve().parents[1] / "data" / "rubik_simple.db"
 
 
 class Pump(Entity):
