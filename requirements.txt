@@ -1,0 +1,5 @@
+ursina
+rubik-solver-py
+numpy
+aiosqlite
+pytest
